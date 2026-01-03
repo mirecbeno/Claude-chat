@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Claude-like Chat",
+  "description": "A sophisticated chat interface mimicking Claude, featuring chat history, API key management, and markdown support using Gemini API.",
+  "requestFramePermissions": []
+}
